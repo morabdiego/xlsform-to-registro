@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "xlsform-to-registro"
-version = "1.0.0"
+version = "2.0.0"
 description = "Generador de Diseños de Registro (Data Dictionaries) institucionales en Excel a partir de formularios XLSForm"
 readme = "README.md"
 license = "MIT"
@@ -50,3 +50,11 @@ xlsform-to-registro = "xlsform_to_registro.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/xlsform_to_registro"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
